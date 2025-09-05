@@ -1,0 +1,35 @@
+body{
+    background-image: url(hi.jpeg.jpg);
+    background-repeat: no-repeat;
+}
+form{
+    opacity: 70%;
+    color: rgb(96, 76, 211);
+    text-align: center;
+}
+input{
+    border-bottom: 2px solid white;
+    background: transparent;
+}
+.p{
+    margin-top: 20px;
+    height: 40px;
+    border: blue 5px solid;
+    border-radius: 20px;
+}
+input::placeholder{
+    color: blue;
+    font-family: 'Times New Roman', Times, serif;
+}
+.box{/*
+    background-color: rgba(255, 145, 0, 0.301) ;
+    border: 5px blue solid;
+    margin: 40px 500px;
+    border-radius: 10px;
+    padding: 50px 10px;*/
+}
+.container{/*
+  border: 23px black solid;
+  display: inline-block;
+  flex-direction: row;*/
+}
